@@ -60,7 +60,29 @@ export function TechOrbit() {
 
       <div className="orbit__chip" aria-hidden="true">
         <span className="orbit__chip-dot" />
-        Responsive · Accessible · Performant
+        UI/UX · Responsive · Accessible
+      </div>
+
+      <div className="orbit__ui" aria-hidden="true">
+        <div className="orbit__ui-head">
+          <span className="orbit__ui-title">UI/UX</span>
+          <span className="orbit__ui-tags">
+            <b>HTML</b>
+            <b>CSS</b>
+          </span>
+        </div>
+        <div className="orbit__ui-wire">
+          <i className="w-hero" />
+          <i className="w-a" />
+          <i className="w-b" />
+          <i className="w-btn" />
+        </div>
+        <div className="orbit__ui-swatches">
+          <i style={{ background: "#7c5cff" }} />
+          <i style={{ background: "#22d3ee" }} />
+          <i style={{ background: "#fb923c" }} />
+          <i style={{ background: "#86efac" }} />
+        </div>
       </div>
 
       <div className="orbit__code" aria-hidden="true">

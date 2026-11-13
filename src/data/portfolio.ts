@@ -17,7 +17,7 @@ export const profile: Profile = {
   lastName: "Shah",
   initials: "SS",
   title: "Senior Frontend Developer",
-  specialization: ["Angular", "React.js", "Next.js", "TypeScript", "JavaScript"],
+  specialization: ["UI/UX", "Angular", "React.js", "Next.js", "TypeScript", "HTML/CSS"],
   yearsExperience: "13+",
   email: "sapangshah@gmail.com",
   phone: "+91 9904167154",
@@ -30,9 +30,9 @@ export const profile: Profile = {
   resumeUrl: "/Sapan_Shah_Resume_FE.pdf",
   resumeFileName: "Sapan_Shah_Resume_FE.pdf",
   intro:
-    "13+ years of building scalable, responsive and high-performance web applications with Angular, React.js and Next.js — from enterprise platforms to AI-powered dashboards.",
+    "13+ years of crafting polished UI/UX and building scalable, responsive, high-performance web applications with Angular, React.js and Next.js — from enterprise platforms to AI-powered dashboards.",
   siteDescription:
-    "Sapan Shah is a Senior Frontend Developer with 13+ years of experience building scalable, high-performance web applications with Angular, React.js, Next.js and TypeScript. Based in Ahmedabad, India and ready to relocate.",
+    "Sapan Shah is a Senior Frontend Developer and UI/UX specialist with 13+ years of experience building scalable, high-performance web applications with Angular, React.js, Next.js, TypeScript and pixel-perfect HTML/CSS. Based in Ahmedabad, India and ready to relocate.",
 };
 
 export const navItems: NavItem[] = [
@@ -48,6 +48,7 @@ export const navItems: NavItem[] = [
 export const summary: Summary = {
   lead: "Senior Frontend Developer with 13+ years of experience building scalable, responsive, and high-performance web applications.",
   paragraphs: [
+    "UI development is my core skill: I turn designs into clean, accessible, pixel-perfect interfaces and care about the UI/UX details that make products feel effortless to use.",
     "Strong experience in frontend architecture, reusable components, responsive UI development, performance optimization, and maintainable frontend solutions.",
     "Experienced in developing enterprise applications, SaaS platforms, admin dashboards, AI-powered dashboards, and data visualization interfaces.",
     "Hands-on experience with Angular, React.js, Next.js, TypeScript, JavaScript, HTML5, CSS3, and modern frontend technologies.",
@@ -68,7 +69,7 @@ export const profileFacts: ProfileFact[] = [
   { label: "Relocation", value: "Ready to Relocate" },
   { label: "Experience", value: "13+ Years" },
   { label: "Stack", value: "Angular / React / Next.js / TypeScript" },
-  { label: "Focus", value: "Frontend Architecture & UI/UX" },
+  { label: "Focus", value: "UI/UX, Frontend Architecture & CI/CD" },
 ];
 
 export const experiences: Experience[] = [
@@ -87,8 +88,9 @@ export const experiences: Experience[] = [
       "Worked on frontend architecture and reusable component development.",
       "Participated in code reviews and maintained UI development standards.",
       "Developed admin dashboards, AI dashboards, and data visualization interfaces.",
-      "Built responsive interfaces using Tailwind CSS, Bootstrap, SCSS, HTML, and CSS.",
+      "Built responsive, pixel-perfect UI/UX using Tailwind CSS, Bootstrap, SCSS, HTML, and CSS.",
       "Integrated REST APIs.",
+      "Worked with CI/CD pipelines for build and deployment workflows.",
       "Focused on responsive design, accessibility, and performance.",
       "Used AI-assisted development tools to improve productivity and code quality.",
     ],
@@ -216,10 +218,10 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     id: "design",
-    title: "UI/UX and Design",
+    title: "UI Development and UI/UX",
     icon: "pen",
     span: 4,
-    skills: ["UI/UX Development", "User-Centered Design", "Wireframes", "PSD/Figma to HTML", "Pixel-Perfect Development"],
+    skills: ["UI Development", "UI/UX Development", "User-Centered Design", "Wireframes", "PSD/Figma to HTML", "Pixel-Perfect Development"],
   },
   {
     id: "dashboards",
@@ -280,7 +282,8 @@ export const skillGroups: SkillGroup[] = [
       "Jira",
       "TargetProcess",
       "Agile Methodology",
-      "Basic CI/CD",
+      "CI/CD Pipelines",
+      "Vercel Deployments",
     ],
   },
   {
